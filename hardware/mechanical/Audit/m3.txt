@@ -1,0 +1,14 @@
+Cap 4 OK: M3x10, D2.5 x 9.5, grip 2.1, bottom clearance 1.6, D6.6 x 1.95
+Cap 3 OK: M3x10, D2.5 x 9.5, grip 2.1, bottom clearance 1.6, D6.6 x 1.95
+Cap 2 OK: M3x10, D2.5 x 9.5, grip 2.1, bottom clearance 1.6, D6.6 x 1.95
+Cap 1 OK: M3x10, D2.5 x 9.5, grip 2.1, bottom clearance 1.6, D6.6 x 1.95
+Panel 0 OK: M3x10, D2.5 x 9.3, grip 2.1, bottom clearance 1.4, D6.6 x 1.9
+Panel 1 OK: M3x10, D2.5 x 9.3, grip 2.1, bottom clearance 1.4, D6.6 x 1.9
+Side 4 OK: M3x10, D2.5 x 9.3, grip 2.1, bottom clearance after clamping 1.4
+Side 3 OK: M3x10, D2.5 x 9.3, grip 2.1, bottom clearance after clamping 1.4
+Side 2 OK: M3x10, D2.5 x 9.3, grip 2.1, bottom clearance after clamping 1.4
+Side 1 OK: M3x10, D2.5 x 9.3, grip 2.1, bottom clearance after clamping 1.4
+Checked drop-in pin and seat 4 head below top by 0.20, through bore D5.4, door D5.6
+Checked drop-in pin and seat 3 head below top by 0.20, through bore D5.4, door D5.6
+Checked drop-in pin and seat 2 head below top by 0.20, through bore D5.4, door D5.6
+Checked drop-in pin and seat 1 head below top by 0.20, through bore D5.4, door D5.6

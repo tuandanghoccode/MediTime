@@ -1,0 +1,14 @@
+R5_1 Lower108 1 146.45
+R5_1 Upper132 1 199.63
+R5_1 Door 4 12.29
+R5_1 Cassette 4 40.32
+R5_1 Pin 4 0.25
+R5_1 Cap 4 2.3
+R5_1 Display 1 10.18
+R5_1 Carrier 1 10.43
+R5_1 Controls 1 13.77
+R5_1 601.1
+A 1 161.0
+B 1 224.01
+D 1 33.51
+C 2 91.68

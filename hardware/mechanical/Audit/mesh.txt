@@ -1,0 +1,8 @@
+Cap mm [23.2  53.4   4.05] bad edges 0 cm3 2.23 volume delta % 0.0189 closed True
+Carrier mm [ 8.2 49.  77. ] bad edges 0 cm3 8.95 volume delta % -0.0 closed True
+Cassette mm [120.   93.7  59.3] bad edges 0 cm3 41.56 volume delta % 0.0053 closed True
+Chassis mm [180. 100. 240.] bad edges 0 cm3 333.29 volume delta % 0.0027 closed True
+Controls mm [ 57.6    9.45 119.3 ] bad edges 0 cm3 19.43 volume delta % 0.0092 closed True
+Display mm [ 57.6    9.45 119.3 ] bad edges 0 cm3 13.56 volume delta % 0.0063 closed True
+Door mm [105.6  19.   51.8] bad edges 0 cm3 12.27 volume delta % -0.0008 closed True
+Pin mm [ 8.   8.  10.9] bad edges 0 cm3 0.25 volume delta % -0.0506 closed True

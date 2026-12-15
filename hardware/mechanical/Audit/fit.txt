@@ -1,0 +1,25 @@
+tested MG90S driver D4.8 y=5.625
+tested ear shank D2.3 y=5.625
+tested MG90S driver D4.8 y=33.125
+tested ear shank D2.3 y=33.125
+tested horn driver D4 x=91.5
+tested horn head D3.5 x=91.5
+tested horn driver D4 x=97.5
+tested horn head D3.5 x=97.5
+tested horn centre driver D4 before door
+tested M3 cap driver D5
+tested M3 panel D5 59
+tested M3 panel D5 179
+tested LED flange D4.0 29.5
+tested LED flange D4.0 88.5
+tested LED flange D4.0 149.5
+tested LED flange D4.0 208.5
+tested plug transverse rear exit z=0
+tested plug transverse rear exit z=60
+tested plug transverse rear exit z=120
+tested plug transverse rear exit z=180
+tested servo wire 3.8x2 rear feed
+tested servo wire 2x3.8 clearance along X
+tested lead vertical chase 12x18
+tested gland shank M12x10
+done

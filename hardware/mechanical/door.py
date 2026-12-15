@@ -1,0 +1,18 @@
+def leaf(p):
+ p.b('Leaf',5.2,0,4.3,90.5,2,56.1)
+ p.fil('Leaf R4',4,[[x,1.5,z] for x in [5.2,90.5] for z in [4.3,56.1]])
+ p.b('Rib on inside',83,1.6,34.5,90,6,55.8)
+ p.b('Drive shelf',83,1.6,38.55,101,18,41.75)
+ p.fil('Shelf corners',2,[[x,18,40] for x in (83,101)])
+ for x in [91.5,97.5]:p.c('Horn clearance '+str(x),x,14,38,0.97,5)
+ p.b('Pivot yoke',83,1.6,50,110.8,8.5,56)
+ p.b('Pivot rim',100.8,7,50,110.8,19,56)
+ p.fil('Pivot corners',4,[[x,19,53] for x in (100.8,110.8)])
+ p.c('Thrust pin',106,14,49,2.8,9)
+ p.cut('Swing margin at 90 degrees',90.6,0,36,112,3.35,57)
+ p.b('Lower brace',8,1.6,7,86,5.6,9.4)
+ p.b('Upper brace',8,1.6,52,84,5.6,54.4)
+ p.cut('Recessed name plate',12,-1,23,70,0.45,39)
+def pivot(p):
+ p.c('Top flange diameter 8',106,14,58.15,4,1.2,'Z','new')
+ p.c('Drop in journal diameter 5',106,14,48.45,2.5,10,'Z','join')

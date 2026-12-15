@@ -1,0 +1,70 @@
+{
+  "bodies": [
+    {
+      "area_mm2": 502.8732397643166,
+      "bbox": {
+        "max": [
+          3.3249999999999997,
+          2.35,
+          3.325
+        ],
+        "min": [
+          -18.174999999999997,
+          -2.2000000000000006,
+          -3.3249999999999997
+        ]
+      },
+      "center_of_mass": [
+        -5.684819313981439,
+        0.6929108650839094,
+        1.353807799712394e-16
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 261,
+      "face_types": {
+        "cylinder": 36,
+        "other": 24,
+        "plane": 50
+      },
+      "faces": 110,
+      "kernel": {
+        "edges": 349,
+        "faces": 136,
+        "shells": 1,
+        "vertices": 218
+      },
+      "mass_g": 0.29022270734587935,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Скругление1",
+      "notes": [],
+      "vertices": 182,
+      "volume_mm3": 224.97884290378244
+    }
+  ],
+  "body_count": 1,
+  "params": [],
+  "sketches": [],
+  "timeline": [
+    {
+      "error": null,
+      "id": 3,
+      "ms": 0.47125100000000003,
+      "name": "Unidirectional shoulder",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BaseFeature",
+      "warning": "solid 'Скругление1': 8 edges lie off their faces' surfaces by more than 0.00001 mm: their tolerances are the gaps they have (up to 9.769e-4 mm)"
+    }
+  ],
+  "total": {
+    "area_mm2": 502.8732397643166,
+    "edges": 261,
+    "faces": 110,
+    "mass_g": 0.29022270734587935,
+    "open_bodies_skipped": 0,
+    "vertices": 182,
+    "volume_mm3": 224.97884290378244
+  }
+}

@@ -1,0 +1,23 @@
+STL/Carrier.stl OK [ 8.2 49.  77. ]
+STL/Controls.stl OK [ 57.6    9.45 119.3 ]
+STL/Door.stl OK [105.6  19.   51.8]
+STL/Chassis.stl OK [180. 100. 240.]
+STL/Cap.stl OK [23.2  53.4   4.05]
+STL/Cassette.stl OK [120.   93.7  59.3]
+STL/Pin.stl OK [ 8.   8.  10.9]
+STL/Display.stl OK [ 57.6    9.45 119.3 ]
+Split/Upper132.stl OK [180. 100. 132.]
+Split/Lower108.stl OK [180. 100. 108.]
+Mini180_R5_1 51 OK, four original spline pairs
+Open_R5_1 51 OK, four original spline pairs
+Service_R5_1 44 OK, four original spline pairs
+Drop 25 OK
+Pull 21 OK
+DisplayTilt 19 OK
+ControlsTilt 19 OK
+Lid 14 OK
+Swing 47 OK
+Print/A_x1.stl OK [183.  173.6 108. ]
+Print/D_x1.stl OK [183.2 126.4  19. ]
+Print/C_x2.stl OK [186.8 197.7  59.3]
+Print/B_x1.stl OK [203. 195. 132.]

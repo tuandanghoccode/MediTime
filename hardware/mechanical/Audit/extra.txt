@@ -1,0 +1,34 @@
+tested plug-in-cassette-0
+tested lead-bay-0
+tested lead-stub-0
+tested barrel-0
+flange D3.8 to housing mm 0.5999999999999943
+tested plug-in-cassette-1
+tested lead-bay-1
+tested lead-stub-1
+tested barrel-1
+flange D3.8 to housing mm 0.5999999999999943
+tested plug-in-cassette-2
+tested lead-bay-2
+tested lead-stub-2
+tested barrel-2
+flange D3.8 to housing mm 0.5999999999999943
+tested plug-in-cassette-3
+tested lead-bay-3
+tested lead-stub-3
+tested barrel-3
+flange D3.8 to housing mm 0.5999999999999943
+tested Full thread panel through
+tested Full thread panel through
+tested M3 full thread through
+tested arm mount 1.6 shank
+tested arm mount 1.6 shank
+tested plug 8 x 4.7 anchored cable through front opening
+LED removal 29.5 3.8 0.5959617418229186 0
+LED removal 29.5 4 0.49597697230727533 0
+LED removal 88.5 3.8 0.5959617418229186 0
+LED removal 88.5 4 0.49597697230727533 0
+LED removal 149.5 3.8 0.5959617418229186 0
+LED removal 149.5 4 0.49597697230727533 0
+LED removal 208.5 3.8 0.5959617418229186 0
+LED removal 208.5 4 0.49597697230727533 0

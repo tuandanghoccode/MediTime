@@ -1,0 +1,72 @@
+{
+  "bodies": [
+    {
+      "area_mm2": 2920.8321866102888,
+      "bbox": {
+        "max": [
+          16.099999999999998,
+          20.975000000000005,
+          6.250100000000003
+        ],
+        "min": [
+          -16.1,
+          -11.275000000000002,
+          -6.075000000000002
+        ]
+      },
+      "center_of_mass": [
+        0.5090160825044905,
+        1.7750569607219306,
+        0.052121206294230275
+      ],
+      "closed": true,
+      "density_g_cm3": 1.29,
+      "edges": 1788,
+      "face_types": {
+        "cone": 45,
+        "cylinder": 104,
+        "other": 174,
+        "plane": 374,
+        "sphere": 16
+      },
+      "faces": 713,
+      "kernel": {
+        "edges": 1965,
+        "faces": 767,
+        "shells": 1,
+        "vertices": 1254
+      },
+      "mass_g": 9.173056384572131,
+      "material": "Default",
+      "measured_by": "smlib",
+      "name": "Зеркальное отражение1",
+      "notes": [],
+      "vertices": 1150,
+      "volume_mm3": 7110.89642214894
+    }
+  ],
+  "body_count": 1,
+  "params": [],
+  "sketches": [],
+  "timeline": [
+    {
+      "error": null,
+      "id": 3,
+      "ms": 3.829322,
+      "name": "Tower Pro MG90S Micro servo",
+      "rolled_back": false,
+      "suppressed": false,
+      "type": "BaseFeature",
+      "warning": "solid 'Зеркальное отражение1': 157 edges lie off their faces' surfaces by more than 0.00001 mm: their tolerances are the gaps they have (up to 1.666e-3 mm)"
+    }
+  ],
+  "total": {
+    "area_mm2": 2920.8321866102888,
+    "edges": 1788,
+    "faces": 713,
+    "mass_g": 9.173056384572131,
+    "open_bodies_skipped": 0,
+    "vertices": 1150,
+    "volume_mm3": 7110.89642214894
+  }
+}
